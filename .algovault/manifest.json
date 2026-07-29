@@ -1,0 +1,29 @@
+{
+  "version": "3.0.0",
+  "lastUpdated": "2026-07-29T06:55:53.176Z",
+  "platforms": {
+    "leetcode": {
+      "submissions": {
+        "find-pivot-index": {
+          "questionId": "724",
+          "title": "Find Pivot Index",
+          "titleSlug": "find-pivot-index",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Prefix Sum"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1785308153176,
+              "runtime": "1 ms",
+              "memory": "47.5 MB",
+              "githubPath": "LeetCode/Array/Find Pivot Index/"
+            }
+          }
+        }
+      },
+      "username": "JEEVA_ARUNASALAM"
+    }
+  }
+}
