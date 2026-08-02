@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-08-02T09:26:28.876Z",
+  "lastUpdated": "2026-08-02T09:31:17.542Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -38,6 +38,25 @@
               "runtime": "364 ms",
               "memory": "47 MB",
               "githubPath": "LeetCode/Hash Table/Find All Anagrams in a String/"
+            }
+          }
+        },
+        "container-with-most-water": {
+          "questionId": "11",
+          "title": "Container With Most Water",
+          "titleSlug": "container-with-most-water",
+          "difficulty": "Medium",
+          "tags": [
+            "Array",
+            "Two Pointers",
+            "Greedy"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1785663077542,
+              "runtime": "5 ms",
+              "memory": "57.6 MB",
+              "githubPath": "LeetCode/Array/Container With Most Water/"
             }
           }
         }
