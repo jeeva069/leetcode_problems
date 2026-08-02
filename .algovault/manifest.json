@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-08-02T09:31:17.542Z",
+  "lastUpdated": "2026-08-02T09:32:59.266Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -53,9 +53,9 @@
           ],
           "solutions": {
             "java": {
-              "syncedAt": 1785663077542,
+              "syncedAt": 1785663179266,
               "runtime": "5 ms",
-              "memory": "57.6 MB",
+              "memory": "77.2 MB",
               "githubPath": "LeetCode/Array/Container With Most Water/"
             }
           }
