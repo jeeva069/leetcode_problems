@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-08-02T09:32:59.266Z",
+  "lastUpdated": "2026-08-02T09:41:15.698Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -57,6 +57,25 @@
               "runtime": "5 ms",
               "memory": "77.2 MB",
               "githubPath": "LeetCode/Array/Container With Most Water/"
+            }
+          }
+        },
+        "add-two-numbers": {
+          "questionId": "2",
+          "title": "Add Two Numbers",
+          "titleSlug": "add-two-numbers",
+          "difficulty": "Medium",
+          "tags": [
+            "Linked List",
+            "Math",
+            "Recursion"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1785663675698,
+              "runtime": "1 ms",
+              "memory": "45.1 MB",
+              "githubPath": "LeetCode/Linked List/Add Two Numbers/"
             }
           }
         }
