@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-07-29T06:55:53.176Z",
+  "lastUpdated": "2026-08-02T09:26:28.876Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -19,6 +19,25 @@
               "runtime": "1 ms",
               "memory": "47.5 MB",
               "githubPath": "LeetCode/Array/Find Pivot Index/"
+            }
+          }
+        },
+        "find-all-anagrams-in-a-string": {
+          "questionId": "438",
+          "title": "Find All Anagrams in a String",
+          "titleSlug": "find-all-anagrams-in-a-string",
+          "difficulty": "Medium",
+          "tags": [
+            "Hash Table",
+            "String",
+            "Sliding Window"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1785662788876,
+              "runtime": "364 ms",
+              "memory": "47 MB",
+              "githubPath": "LeetCode/Hash Table/Find All Anagrams in a String/"
             }
           }
         }
